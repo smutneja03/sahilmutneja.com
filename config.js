@@ -5,5 +5,5 @@ window.SITE = {
   instagram: "https://www.instagram.com/smutneja03/",
   facebook: "https://www.facebook.com/smutneja03",
   x: "https://x.com/smutneja03",
-  github: ""
+  github: "https://github.com/smutneja03"
 };
