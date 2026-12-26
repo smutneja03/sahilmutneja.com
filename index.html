@@ -1,106 +1,75 @@
-
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <link rel="shortcut icon" href="images/favicon.ico">
-
-    <title>Personal Homepage</title>
-
-    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.1.0/css/bootstrap.min.css">
-
-    <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css">
-    
-    <link rel="stylesheet" href="css/buttons.css">
-
-    <link href="css/cover.css" rel="stylesheet">
-
-
-    <!-- Just for debugging purposes. Don't actually copy this line! -->
-    <!--[if lt IE 9]><script src="../../assets/js/ie8-responsive-file-warning.js"></script><![endif]-->
-
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-
-    <style type="text/css">
-
-      .inner a:hover{
-
-        color: #2a6496;
-        text-decoration: underline;
-      }
-
-    </style>
-  </head>
-
-  <body>
-
-    <div class="site-wrapper">
-
-      <div class="site-wrapper-inner">
-
-        <div class="cover-container">
-
-          <div class="masthead clearfix">
-            <div class="inner">
-              <h3 class="masthead-brand">Sahil Mutneja</h3>
-              <ul class="nav masthead-nav">
-                <li class="active"><a href="index.html">Home</a></li>
-                <li><a href="http://smutneja07.wordpress.com/" target="_blank">Blog</a></li>
-                <li><a href="projects.html" target="_blank">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="inner cover">
-            <h1 class="cover-heading">C.S.E Under-Grad @ IIT Mandi</h1>
-            <p class="lead">I'm an undergraduate college senior at Indian Institute of Technology Mandi pursuing Bachelor of Technology in Computer Science and Engineering (Class of 2015).</p>
-          </div>
-
-          <div id="social-bar">
-                <a href="https://www.facebook.com/sahil.mutneja.3" target="_blank">
-                  <button class="btn btn-facebook"><i class="fa fa-facebook"></i> | Facebook</button>
-                </a>
-
-                <a href="https://twitter.com/smutneja03" target="_blank">
-                  <button class="btn btn-twitter"><i class="fa fa-twitter"></i> | Twitter</button>
-                </a>
-
-                <a href="https://plus.google.com/u/0/+SahilMutneja/" target="_blank">
-                  <button class="btn btn-google-plus"><i class="fa fa-google-plus"></i> | Google Plus</button>
-                </a>
-
-                <a href="http://www.linkedin.com/pub/sahil-mutneja/61/681/901" target="_blank">
-                  <button class="btn btn-linkedin"><i class="fa fa-linkedin"></i> | LinkedIn</button>
-                </a>
-
-            </div>
-
-          <div class="mastfoot">
-            <div class="inner">
-              <p><a href="#">Personal Homepage</a>, <a href="#">&copy;smutneja03</a>.</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="../../assets/js/docs.min.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sahil Mutneja, engineering leader in Hyderabad</title>
+<meta name="description" content="Senior engineering manager at Keka in Hyderabad. I help engineers do their best work, and write about engineering, leadership and learning.">
+<meta property="og:title" content="Sahil Mutneja, engineering leader in Hyderabad"><meta property="og:description" content="Senior engineering manager at Keka in Hyderabad. I help engineers do their best work, and write about engineering, leadership and learning."><meta property="og:type" content="website">
+<!-- Once your domain is live, put it in this line and remove the comment marks, so shared links show the picture:
+<meta property="og:image" content="https://YOUR-DOMAIN/share.png"> -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/newsreader-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head><body>
+<style>
+.hero{min-height:100svh;display:flex;flex-direction:column}
+.hero h1{font-size:clamp(78px,min(23.5vw,24svh),236px);line-height:.86;letter-spacing:-.045em;padding-top:clamp(36px,9svh,110px);margin-left:-.04em}
+.hero h1 span{display:block}@media(min-width:900px){.hero h1{font-size:min(15.4vw,38svh,186px);line-height:.95;padding-top:clamp(40px,14svh,150px);white-space:nowrap}.hero h1 span{display:inline-block}}
+.intro{flex:1;position:relative;padding-block:clamp(30px,5svh,56px) 56px;margin-top:clamp(20px,3svh,36px)}
+.intro::before{content:"";position:absolute;left:var(--gut);top:0;bottom:0;width:2px;background:var(--coral);transform-origin:top}
+.intro p{font-size:clamp(21px,2.5vw,29px);line-height:1.38;max-width:29ch;margin:0;text-wrap:pretty}.intro p+p{font-size:18px;line-height:1.6;color:var(--quiet);max-width:44ch;margin-top:18px}
+@media(prefers-reduced-motion:no-preference){
+ .hero h1 span,.intro p{animation:rise .5s var(--out) backwards}.hero h1 span+span{animation-delay:.07s}.intro p{animation-delay:.14s}.intro p+p{animation-delay:.21s}
+ .intro::before{animation:grow .5s .3s var(--out) backwards}
+ .seen .hero *,.seen .intro::before{animation:none}
+}
+@keyframes rise{from{opacity:.01;transform:translateY(24px)}}@keyframes grow{from{transform:scaleY(0)}}
+</style>
+<script>try{if(sessionStorage.seen)document.documentElement.classList.add("seen");sessionStorage.seen=1}catch{}</script>
+<header class="wine hero" id="top"><nav aria-label="Main"><a href="#top">Sahil Mutneja</a><a href="#work">Work</a><a href="blog/index.html">Blog</a><a href="#contact">Contact</a></nav>
+<div class="wrap"><h1><span>Sahil</span> <span>Mutneja</span></h1></div>
+<div class="wrap intro"><p>I help engineers do their best work, and build things customers can count on.</p><p>Senior engineering manager at Keka in Hyderabad. Over ten years I’ve worked on digital identity, payments, campus hiring and now HR and AI, first as an engineer and then leading teams.</p></div></header><main><style>
+.work{padding-block:0;position:relative;overflow-x:clip}
+.work ol{list-style:none;margin:0;padding-block:clamp(56px,10vw,130px) clamp(56px,8vw,110px);position:relative}
+.line{position:absolute;left:var(--gut);top:0;bottom:0;width:2px;background:var(--coral);transform-origin:top}
+.work li:not(.line){position:relative;padding-bottom:clamp(64px,10vw,130px)}.work li:last-child{padding:0}
+.work h2{font-size:var(--s);line-height:1;letter-spacing:-.04em;position:relative;margin-left:-.03em}
+.work h2::before{content:"";position:absolute;left:calc(var(--in)*-1 + .03em - 6px);top:calc(.52em - 7px);width:14px;height:14px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 6px var(--wine)}
+.n{display:inline-block;padding:0 .06em .12em 0;color:var(--onwine)}
+.a{--s:clamp(104px,25vw,280px)}.b{--s:clamp(66px,14.5vw,164px)}.c{--s:clamp(54px,10vw,112px)}.d{--s:clamp(42px,7vw,80px)}.e{--s:clamp(34px,5vw,58px)}
+.role{color:var(--quiet);margin:8px 0 0}.a .role{font-size:clamp(20px,2.2vw,25px);color:var(--coral);margin-top:0}
+.work .steps{padding:0;margin:4px 0 0;display:grid;gap:6px;overflow:visible;view-timeline:none}.work .steps li{padding:0;display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;view-timeline:none!important}.steps b{font-weight:400;font-size:clamp(20px,2.2vw,25px);color:var(--coral)}.steps li+li b{color:var(--onwine);font-size:19px}.steps span{color:var(--quiet);font-size:17px}
+.field{font:400 clamp(23px,2.7vw,34px)/1.2 var(--serif);letter-spacing:-.01em;margin:6px 0 0;max-width:none}.a .field{margin:0 0 20px}
+.work .old{gap:22px;margin-top:14px}.old b,.steps.old li+li b{color:var(--onwine);font-size:20px}.old p{flex:0 0 min(100%,62ch);margin:2px 0 0;color:var(--quiet);max-width:none}.old li::after{content:none}.steps.old li{display:block!important}.old b{margin-right:16px}.old span{display:inline-block}.old p{max-width:62ch!important}.d .old{margin-top:8px}
+.work dl.four{grid-template-columns:repeat(2,minmax(0,1fr));max-width:860px}.four dd{max-width:40ch}@media(max-width:640px){.work dl.four{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:clamp(21px,2.4vw,28px);line-height:1.42;max-width:34em;margin:26px 0 0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:30px 48px;margin:52px 0 0}dt{font:400 28px/1.2 var(--serif)}dd{margin:8px 0 0;color:var(--quiet);max-width:34ch}
+.ridge{display:block;width:max(calc(100vw - var(--gut)),760px);height:auto;margin-left:var(--gut);overflow:visible;position:relative;margin-bottom:-1px}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+ .work ol{view-timeline:--l;view-timeline-inset:0% 38%}
+ .line{animation:grow linear both;animation-timeline:--l;animation-range:entry-crossing 0% entry-crossing 100%}
+ .work li:not(.line){view-timeline:--r;view-timeline-inset:0% 38%}
+ .work h2::before{animation:dot linear both;animation-timeline:--r;animation-range:entry 0px entry 90px}
+ .n{color:transparent;background:linear-gradient(var(--onwine),var(--onwine)) 0 0/100% 100% no-repeat,linear-gradient(var(--faint),var(--faint));-webkit-background-clip:text;background-clip:text;animation:inkin linear both;animation-timeline:--r;animation-range:entry 0px entry 220px}
+ .ridge path.s{stroke-dasharray:1;animation:draw linear both;animation-timeline:view(block 0% 38%);animation-range:entry-crossing 0% cover 62%}
+}}
+@keyframes dot{from{background:#6d3a47;transform:scale(.6)}}@keyframes inkin{from{background-size:0% 100%,100% 100%}}@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+</style>
+<section class="wine work" id="work" aria-label="Work, latest first"><ol class="wrap"><li class="line" aria-hidden="true"></li><li class="a"><h2><span class="n">Keka</span></h2><p class="field">HR, payroll and AI on one people platform</p><ol class="steps"><li><b>Senior engineering manager</b><span>Now</span></li><li><b>Engineering manager</b><span>Joined January 2025</span></li></ol>
+<p class="lead">I lead platform, AI services, marketplace and integrations. My teams build the foundation that Keka’s product teams rely on, and connect Keka to the tools customers already use.</p>
+<dl><div><dt>PeopleOS platform</dt><dd>Building the shared base for PeopleOS, which brings HR, payroll, talent and time together for customers across geographies.</dd></div><div><dt>AI services</dt><dd>Bringing Keka into AI assistants like Claude through our MCP connector, and building Keka Copilot, the assistant that answers people’s questions.</dd></div><div><dt>Marketplace and integrations</dt><dd>Setting up the marketplace and leading its engineering, so Keka works with the apps that run the rest of a customer’s business.</dd></div></dl></li><li class="b"><h2><span class="n">Superset</span></h2><p class="field">Campus hiring across India</p><ol class="steps old"><li><b>Engineering manager</b><span>December 2021 to January 2025</span><p>Helped colleges, students and employers run campus hiring in one place. Built and launched two new products: Superset Assessments, so employers can assess talent at scale, and Launchpad, which gets students ready for their first job.</p></li></ol></li><li class="c"><h2><span class="n">ShopX</span></h2><p class="field">Commerce and payments for small-town retailers</p><ol class="steps old"><li><b>Associate engineering manager</b><span>January to October 2021</span><p>Led the consumer app that connected shoppers with local retailers, and helped it grow to 230K+ users.</p></li><li><b>Senior software engineer</b><span>2017 to 2021</span><p>Owned the banking and payments behind 200K+ retailers in 500+ towns. Brought them UPI, and led the move off Yes Bank during its 2020 moratorium with no disruption to business.</p></li><li><b>Product engineer</b><span>2016 to 2017</span><p>Grew from developer to tech lead on the app retailers used to run their business. A hackathon idea I built became Yardstick, a tool for managing field sales.</p></li></ol></li><li class="d"><h2><span class="n">Khosla Labs</span></h2><p class="field">Digital identity on India Stack</p><ol class="steps old"><li><b>Software engineer</b><span>July 2015 to March 2016</span><p>My first job, on Aadhaar Bridge in its first year. It gave companies a secure way to verify who their customers are.</p></li></ol></li><li class="e"><h2><span class="n">IIT Mandi</span></h2><p class="role">Computer science, class of 2015. Where the line starts.</p></li></ol>
+<svg class="ridge" viewBox="0 0 1200 230" aria-hidden="true"><path fill="var(--paper)" d="M-3000 171H20L120 118 170 138 290 40 345 96 392 70 480 150 560 108 640 158 760 84 830 130 900 104 1010 166 1120 128 1240 170 1400 120 1700 176H4000V232H-3000z"/><path class="s" pathLength="1" fill="none" stroke="var(--coral)" stroke-width="2.200" stroke-linejoin="round" d="M1 0V150Q2 174 24 168L120 118 170 138 290 40 345 96 392 70 480 150 560 108 640 158 760 84 830 130 900 104 1010 166 1120 128 1240 170 1400 120 1700 176"/></svg></section><style>.traits{margin:48px 0 0;display:block}.traits div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8px 64px;align-items:baseline;border-top:1px solid var(--rule);padding:26px 0}.traits div:last-child{border-bottom:1px solid var(--rule)}.traits dt{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.02em}.traits dd{margin:0;color:var(--mute);max-width:44ch;font-size:19px}@media(max-width:700px){.traits div{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="wrap" id="traits" style="padding-bottom:0"><h2>How I work</h2><dl class="traits"><div><dt>Customer first</dt><dd>I want engineers to feel what the customer feels. It changes what they build, and how carefully they build it.</dd></div><div><dt>Reliability</dt><dd>I make sure on-call is set up properly and services stay steady, because customers are the first to feel it when they aren’t.</dd></div><div><dt>Ownership</dt><dd>A problem belongs to the team from the first conversation until long after release.</dd></div><div><dt>Outcomes</dt><dd>I keep asking what changed because we shipped, and stay focused on that.</dd></div><div><dt>Growing people</dt><dd>The best sign of my work is what engineers can take on now that they couldn’t before.</dd></div><div><dt>Curiosity</dt><dd>I like learning how things work, whether that’s a new technology or a new corner of the city.</dd></div></dl></section>
+<section class="wrap" id="blog"><h2>Writing</h2><ul class="posts" style="margin:48px 0 26px"><li><h3><a href="blog/why-i-am-writing.html" style="view-transition-name:post-1">Why I’m starting to write</a></h3><p>What I plan to share here, and who it’s for.</p></li></ul><a href="blog/index.html">All posts</a></section>
+<style>.shelf{list-style:none;margin:48px 0 0;padding:0;border-bottom:1px solid var(--rule)}.shelf li{border-top:1px solid var(--rule);padding:26px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:6px 64px;align-items:baseline}.shelf p{margin:0;color:var(--mute);font-size:19px}.shelf cite{font:400 clamp(30px,4vw,46px)/1.1 var(--serif);letter-spacing:-.02em}.shelf b{font-weight:500;color:var(--link)}@media(max-width:700px){.shelf li{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="wrap" id="reading" style="padding-top:0"><h2>On my shelf</h2><p style="font-size:clamp(21px,2.4vw,28px);line-height:1.42;margin:30px 0 0;max-width:30em">Politics and finance pull me in most. On any given evening I’m probably reading or watching something on one of them.</p>
+<ul class="shelf">
+<!-- To add a book: copy the line below, then change the title, the author and the status (Reading now, On my radar, or Finished). -->
+<li><cite>Risk and Reward</cite><p>Ben Carlson. <b>Reading now</b></p></li>
+<li><cite>Belonging: A Journey of Love</cite><p>Sonia Gandhi. <b>On my radar</b></p></li>
+<li><cite>Tuesdays with Morrie</cite><p>Mitch Albom. Finished</p></li>
+</ul></section>
+<section class="wrap" style="padding-top:0"><h2>Off the clock</h2><p style="font-size:clamp(21px,2.4vw,28px);line-height:1.42;margin:30px 0 0;max-width:30em">Usually in a café I haven’t tried before, or somewhere I’m seeing for the first time. If you know a good one in Hyderabad, that’s reason enough to write to me.</p></section>
+<style>.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px 80px}form{display:grid;gap:30px;position:relative}label{display:grid;gap:4px;color:var(--quiet);font-size:16px}input,textarea{width:100%;font:400 20px/1.4 var(--sans);color:var(--onwine);background:none;border:0;border-bottom:1px solid var(--faint);border-radius:0;padding:10px 0;resize:vertical}input:focus,textarea:focus{outline:0;border-color:var(--coral);box-shadow:0 1px 0 var(--coral)}form .btn{justify-self:start}#status{margin:0;min-height:1.6em}.hp{position:absolute;left:-9999px;width:1px}@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="wine" id="contact"><div class="wrap contact"><div><h2>Write to me</h2><p style="margin:24px 0 0;color:var(--quiet);max-width:34ch">About engineering, leading teams, or an idea you want to talk through. It comes straight to my inbox.</p><p class="social" style="margin:28px 0 0"></p></div>
+<form id="contact-form"><label>Your name<input id="f-name" name="name" autocomplete="name" required></label><label>Your email<input id="f-email" type="email" name="email" autocomplete="email" required></label><label>Message<textarea id="f-msg" name="message" rows="4" required></textarea></label><input class="hp" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true"><button class="btn">Send message</button><p id="status" role="status"></p></form></div></section>
+</main>
+<footer class="wine"><div class="wrap"><span>Sahil Mutneja, Hyderabad</span><div class="social"></div><a href="blog/index.html">Blog</a><a href="#contact">Contact</a></div></footer>
+<script src="config.js"></script><script src="site.js"></script></body></html>

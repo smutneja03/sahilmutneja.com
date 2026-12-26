@@ -1,0 +1,38 @@
+/* One idea: a single line runs from the name, down through each role, and becomes the hills of Mandi. */
+@font-face{font-family:Newsreader;src:url(fonts/newsreader-display.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Hanken;src:url(fonts/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:SerifFallback;src:local("Georgia");size-adjust:92%}
+:root{color-scheme:light dark;
+--wine:#35101c;--onwine:#f9ece9;--quiet:#cfa3a8;--faint:#a3727c;--coral:#ff9d8a;
+--paper:light-dark(#fbf1ef,#1c070d);--ink:light-dark(#35101c,#f9ece9);--mute:light-dark(#77474f,#cfa3a8);--link:light-dark(#b0243c,#ff9d8a);--rule:light-dark(#e3cbc9,#4d2430);
+--gut:max(20px,calc((100vw - 1120px)/2));--in:clamp(28px,6vw,84px);--out:cubic-bezier(.22,1,.36,1);
+--serif:Newsreader,SerifFallback,Georgia,serif;--sans:Hanken,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:32px;background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,68px)}h3{font-size:clamp(26px,3.4vw,36px);line-height:1.15;letter-spacing:-.015em}
+p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
+.wrap{padding-inline:calc(var(--gut) + var(--in)) var(--gut)}
+.wine{background:var(--wine);color:var(--onwine);--link:var(--coral);--mute:var(--quiet);--rule:#5d2c39}
+a{color:inherit;text-decoration:none;background:linear-gradient(var(--link),var(--link)) 0 100%/100% 1px no-repeat;transition:color .16s}
+a:hover{color:var(--link)}:focus-visible{outline:2px solid var(--link);outline-offset:5px}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(18px,3vw,36px);padding:18px var(--gut) 18px calc(var(--gut) + var(--in));font-size:16px}
+nav a{padding:12px 0;background-size:0 1px;background-position:0 78%}nav a:first-child{margin-right:auto;font-weight:600;view-transition-name:wordmark}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--coral);color:#35101c;font:600 17px/1 var(--sans);padding:18px 28px;cursor:pointer;transition:background .16s,transform .16s var(--out)}
+.btn:hover{background:#ffb9aa;color:#35101c}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.6}
+section{padding-block:clamp(88px,13vw,160px)}
+.posts{list-style:none;margin:0;padding:0}.posts li{border-top:1px solid var(--rule);padding:28px 0}.posts li:last-child{border-bottom:1px solid var(--rule)}
+.posts p{margin:10px 0 0;color:var(--mute)}.posts h3 a{background-size:0 1px}
+footer{padding-block:28px 36px;font-size:16px;color:var(--mute)}footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}footer span{margin-right:auto}footer a{display:inline-block;padding:10px 0;background-position:0 80%}
+.head{padding-bottom:clamp(56px,9vw,110px)}.head h1{font-size:clamp(46px,8vw,96px);padding-top:clamp(40px,8vw,90px)}.head p{margin:20px 0 0;color:var(--mute)}
+article{padding-block:clamp(48px,7vw,88px) 110px}article p,article li{font-size:19px;line-height:1.7;max-width:62ch}article h2{font-size:34px;margin:1.6em 0 .5em}article li{margin-bottom:.5em}
+@media(hover:hover){.posts h3 a:hover,nav a:hover{background-size:100% 1px}}
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ html{scroll-behavior:smooth}::view-transition-group(*){animation-duration:.3s;animation-timing-function:var(--out)}::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
+ .posts h3 a,nav a{transition:background-size .3s var(--out),color .16s}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){footer span{flex-basis:100%}}
+.social{display:flex;flex-wrap:wrap;gap:4px 22px}.social a{padding:10px 0;background-position:0 80%}.social:empty{display:none!important}
