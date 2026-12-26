@@ -8,10 +8,10 @@ Plain HTML and CSS, no build step. Open index.html to see it.
 - blog/: one HTML file per post
 
 ## Add a blog post
-1. Copy blog/why-i-am-writing.html to a new name, e.g. blog/my-post.html. Change the title, description, date and text.
-2. In blog/index.html, copy the list item under the "New post" comment, paste it on top and edit it.
-3. Optionally add it to "From the blog" in index.html.
-4. Push the change to GitHub and Cloudflare publishes it.
+1. Make a new page in blog/, e.g. blog/my-post.html. The old post in git history (commit d64fb4e, blog/why-i-am-writing.html) has the right layout to copy.
+2. In blog/index.html, follow the "First post" comment to list it.
+3. In index.html, link it in the Writing section.
+4. Push to master and Cloudflare publishes it.
 
 ## When the domain changes
 In index.html and the blog pages, replace sahilmutneja.pages.dev in the og:image line with the new domain.
