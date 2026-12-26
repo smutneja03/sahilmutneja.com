@@ -6,10 +6,15 @@ for (const box of document.querySelectorAll(".social"))
     const a = document.createElement("a"); a.href = S[k]; a.textContent = label; a.rel = "me noopener"; box.append(a);
   }
 const f = document.getElementById("contact-form");
+// Until a Web3Forms key is set in config.js, visitors see the links instead of a form that can't send.
+if (f && !S.web3formsKey) {
+  f.hidden = true; f.style.display = "none";
+  const intro = document.querySelector("#contact p");
+  if (intro) intro.textContent = "About engineering, leading teams, or an idea you want to talk through. LinkedIn is the best place to reach me.";
+}
 if (f) f.addEventListener("submit", async e => {
   e.preventDefault();
   const out = document.getElementById("status"), b = f.querySelector("button");
-  if (!S.web3formsKey) { out.textContent = "This form isn't connected yet. Add the Web3Forms key in config.js, then try again."; return; }
   b.disabled = true; out.textContent = "Sending your message.";
   try {
     const data = Object.fromEntries(new FormData(f));
