@@ -13,8 +13,8 @@ Plain HTML and CSS, no build step. Open index.html to see it.
 2. In blog/index.html, follow the "First post" comment to list it.
 3. Push to master and Cloudflare publishes it.
 
-## When the domain changes
-In index.html, beyond/index.html and the blog pages, replace sahilmutneja.pages.dev in the og:image line with the new domain.
+## If the domain ever changes
+In index.html, beyond/index.html and the blog pages, replace sahilmutneja.com in the og:image line with the new domain.
 
 ## Update your reading list
 In beyond/index.html, find "To add a book" and copy the line under it. Use "Reading now", "On my radar" or "Finished" as the status.
