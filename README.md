@@ -11,10 +11,11 @@ Plain HTML and CSS, no build step. Open index.html to see it.
 ## Add a blog post
 1. Make a new page in blog/, e.g. blog/my-post.html. The old post in git history (commit d64fb4e, blog/why-i-am-writing.html) has the right layout to copy.
 2. In blog/index.html, follow the "First post" comment to list it.
-3. Push to master and Cloudflare publishes it.
+3. Add its address to sitemap.xml.
+4. Push to master and Cloudflare publishes it.
 
 ## If the domain ever changes
-In index.html, beyond/index.html and the blog pages, replace sahilmutneja.com in the og:image line with the new domain.
+In index.html, beyond/index.html, the blog pages, robots.txt and sitemap.xml, replace sahilmutneja.com with the new domain.
 
 ## Update your reading list
 In beyond/index.html, find "To add a book" and copy the line under it. Use "Reading now", "On my radar" or "Finished" as the status.

@@ -21,8 +21,8 @@ if (f) f.addEventListener("submit", async e => {
     data.access_key = S.web3formsKey; data.subject = "Website message from " + data.name;
     const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
     const j = await r.json(); if (!r.ok || !j.success) throw 0;
-    f.reset(); out.textContent = "Message sent. I'll reply by email.";
-  } catch { out.textContent = "The message didn't go through. Your text is still here, so check your connection and send it again."; }
+    f.reset(); out.textContent = "Message sent. I’ll reply by email.";
+  } catch { out.textContent = "The message didn’t go through. Your text is still here, so check your connection and send it again."; }
   b.disabled = false;
 });
 }
