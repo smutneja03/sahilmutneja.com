@@ -18,7 +18,7 @@ p{margin:0 0 1em;max-width:60ch;text-wrap:pretty}
 a{color:inherit;text-decoration:none;background:linear-gradient(var(--link),var(--link)) 0 100%/100% 1px no-repeat;transition:color .16s}
 a:hover{color:var(--link)}:focus-visible{outline:2px solid var(--link);outline-offset:5px}
 nav{display:flex;flex-wrap:wrap;gap:0 clamp(18px,3vw,36px);padding:18px var(--gut) 18px calc(var(--gut) + var(--in));font-size:16px}
-nav a{padding:12px 0;background-size:0 1px;background-position:0 78%}nav a:first-child{margin-right:auto;font-weight:600;view-transition-name:wordmark}
+nav a{padding:12px 0;background-size:0 1px;background-position:0 78%}nav a[aria-current]{background-size:100% 1px}nav a:first-child{margin-right:auto;font-weight:600;view-transition-name:wordmark}
 .btn{display:inline-block;border:0;border-radius:99px;background:var(--coral);color:#35101c;font:600 17px/1 var(--sans);padding:18px 28px;cursor:pointer;transition:background .16s,transform .16s var(--out)}
 .btn:hover{background:#ffb9aa;color:#35101c}.btn:active{transform:scale(.97)}.btn:disabled{opacity:.6}
 section{padding-block:clamp(88px,13vw,160px)}
@@ -34,5 +34,5 @@ article{padding-block:clamp(48px,7vw,88px) 110px}article p,article li{font-size:
  .posts h3 a,nav a{transition:background-size .3s var(--out),color .16s}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media(max-width:600px){footer span{flex-basis:100%}}
+@media(max-width:600px){nav{gap:0 20px}nav a:first-child{flex-basis:100%;padding-bottom:4px}footer span{flex-basis:100%}}
 .social{display:flex;flex-wrap:wrap;gap:4px 22px}.social a{padding:10px 0;background-position:0 80%}.social:empty{display:none!important}
