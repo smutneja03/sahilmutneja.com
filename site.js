@@ -1,10 +1,5 @@
 {
 const S = window.SITE || {};
-const links = [["linkedin", "LinkedIn"], ["instagram", "Instagram"], ["facebook", "Facebook"], ["x", "X"], ["github", "GitHub"]];
-for (const box of document.querySelectorAll(".social"))
-  for (const [k, label] of links) if (S[k]) {
-    const a = document.createElement("a"); a.href = S[k]; a.textContent = label; a.target = "_blank"; a.rel = "me noopener"; box.append(a);
-  }
 const f = document.getElementById("contact-form");
 // Until a Web3Forms key is set in config.js, visitors see the links instead of a form that can't send.
 if (f && !S.web3formsKey) {
